@@ -2,20 +2,19 @@
 .curso-main-container.pb-3
   BannerInterno(icono="fas fa-sitemap" titulo="Síntesis")
   .container.tarjeta.tarjeta--blanca.p-4.p-md-5
-    p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu tincidunt erat. 
-    
-
+    p.mb-5 El #[em marketing] digital genera una relación de conveniencia entre la marca y sus seguidores, ya que desde las redes sociales se aborda al público objetivo con información que este mismo está buscando. En el siguiente diagrama se presentan los temas y conceptos más importantes tratados dentro de este componente.
+  
     .row.justify-content-center
-      .col-lg-10.mb-5.bgs.p-4.brad
+      .col-lg-12.mb-5
         figure
-          img(src="@/assets/curso/sintesis.svg", alt="Descripción imagen")
+          img(src="@/assets/curso/sintesis.svg", alt="En el diagrama se enuncian los temas trabajados dentro del componente formativo: Marketing y Marketing digital, en cada tema se enuncian las caracteristicas más importantes.")
       .col-auto
-        a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
+        a.anexo.mb-5(:href="obtenerLink('/downloads/sintesis.pdf')" target="_blank")
           .anexo__icono
-            img(src="@/assets/bullets/icono-pdf.svg")
+            img(src="@/assets/template/icono-pdf.svg")
           .anexo__texto
             p Anexo. Síntesis
-
+  
 </template>
 
 <script>

@@ -89,415 +89,678 @@ export default {
       ],
     },
     cuestionario: {
-      tema: 'Nombre del CF',
+      tema: 'Plan de marketing digital',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión de los fundamentos del marketing, la analítica digital y las estrategias para formular un plan de mercadeo digital según el segmento de mercado.',
       barajarPreguntas: true,
-      titulo_aprobado: '¡BUEN TRABAJO!..',
-      titulo_reprobado: 'VUELVA A INTENTARLO..',
+      titulo_aprobado: '¡BUEN TRABAJO!',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Qué diferencia principalmente al marketing digital del marketing convencional?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'La necesidad de identificar al consumidor.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+              texto: 'Los medios utilizados para desarrollar las estrategias.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'La formulación de objetivos comerciales.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'La búsqueda de satisfacción del cliente.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            'Una empresa habilita entregas a domicilio para ampliar su cobertura. ¿Qué variable del marketing mix modifica?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Precio.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'Producto.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: 'Promoción.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
+              texto: 'Plaza.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+          texto:
+            'Antes de lanzar un producto, una marca compara las ofertas de sus competidores. ¿Qué actividad realiza?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
+              texto: 'Benchmarking.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Monitoreo de resultados.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: 'Promoción de ventas.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: 'Fidelización de clientes.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            '¿Qué condición favorece la creación de valor para el cliente?',
+          imagen: require('@/assets/actividad/imagen4.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Que el precio supere el beneficio percibido.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Que el diseño ignore las necesidades del mercado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Que el beneficio percibido supere el precio.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto:
+                'Que la comunicación sustituya los beneficios del producto.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 5,
+          texto:
+            'Una marca busca aumentar el consumo de sus productos actuales entre sus clientes habituales. ¿Qué estrategia aplica?',
+          imagen: require('@/assets/actividad/imagen5.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Desarrollo de mercados.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Desarrollo de productos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Penetración de mercados.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Diversificación del portafolio.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 6,
+          texto:
+            '¿Qué etapa del proceso de marketing permite determinar si las estrategias cumplen los objetivos?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Monitoreo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Identificación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Investigación del entorno.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Diseño del producto.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 7,
+          texto:
+            'Una tienda digital conserva el idioma elegido por cada usuario. ¿Qué tipo de cookie cumple esta función?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'De publicidad comportamental.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'De análisis.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Publicitaria.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'De personalización.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 8,
+          texto:
+            'Un informe presenta el número de sesiones por país. ¿Cuál es la dimensión?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'El número de sesiones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'El país.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'El total de usuarios.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La cantidad de páginas consultadas.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 9,
+          texto: '¿Cuál es la finalidad de un KPI en marketing digital?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Determinar el cumplimiento de los objetivos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Clasificar los productos por su diseño.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Establecer los canales de distribución física.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Definir las características del empaque.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 10,
+          texto:
+            'Una campaña genera ingresos de $3.000.000 con una inversión de $2.000.000. Según la fórmula del componente, ¿cuál es su ROI?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: '150 %.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: '33 %.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: '50 %.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: '100 %.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 11,
+          texto:
+            'El equipo de mercadeo segmenta e interpreta los datos recopilados de un sitio web. ¿Qué fase de la analítica digital desarrolla?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: 'Medición.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
+              texto: 'Análisis.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto: 'Reporting.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
+              texto: 'Promoción.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 7,
-          texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            'Una empresa requiere identificar tendencias de búsqueda por región y periodo. ¿Qué herramienta del componente es pertinente?',
+          imagen: require('@/assets/actividad/imagen2.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Blogger.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'LinkedIn.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Hootsuite.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Google Trends.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 13,
+          texto:
+            '¿Qué recurso reúne los KPI esenciales para determinar rápidamente si se cumplen los objetivos?',
           imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Catálogo de productos.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Formulario de suscripción.',
               esCorrecta: false,
             },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
-          barajarRespuestas: true,
-          opciones: [
             {
-              id: 'a',
-              texto: 'Verdadero',
+              id: 'c',
+              texto: 'Cronograma de publicaciones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Cuadro de mando.',
               esCorrecta: true,
             },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Una empresa registra las preferencias de sus clientes para enviarles ofertas acordes con sus intereses. ¿Qué elemento del Social CRM aplica?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Interactividad.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Personalización.',
               esCorrecta: true,
             },
+            {
+              id: 'c',
+              texto: 'Distribución.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Medición de frecuencia.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            '¿Qué plataforma descrita en el componente permite gestionar publicaciones simultáneas en varias redes sociales?',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Google Trends.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Blogger.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Hootsuite.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'LinkedIn.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 16,
+          texto:
+            'Una marca desea mejorar su posicionamiento en buscadores sin contratar anuncios pagos. ¿Qué estrategia resulta pertinente?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'SEO.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'SEM mediante anuncios pagos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Promoción de ventas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Publicidad gráfica pagada.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 17,
+          texto: '¿Qué actividad caracteriza al SEM según el componente?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Crear exclusivamente publicaciones orgánicas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Gestionar anuncios pagos mediante palabras clave.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Organizar el inventario de la tienda virtual.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Aplicar encuestas de satisfacción posventa.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 18,
+          texto:
+            'Una empresa publica contenidos útiles para captar clientes potenciales. ¿Qué momento del inbound marketing desarrolla?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Atraer.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Conversar.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Seducir.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Monitorear.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 19,
+          texto:
+            'Una marca utiliza formularios de suscripción y CRM para personalizar el contacto con prospectos. ¿Qué momento del inbound marketing aplica?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Atraer.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Seducir.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Conversar.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Medir.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Qué elementos corresponden al cronograma y presupuesto del plan de marketing digital?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Diseño del empaque, marca y variedad de productos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Materias primas, maquinaria y procesos de fabricación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Organigrama, perfiles laborales y contratación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Frecuencia, indicadores, costo del impacto y CPM.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha respondido correctamente. Continúe fortaleciendo sus conocimientos sobre marketing digital.',
+          mensaje_incorrecto:
+            'Revise los conceptos y las estrategias del componente para fortalecer su comprensión.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        '¡Felicitaciones! Ha alcanzado al menos el 70 % de respuestas correctas. Continúe aplicando sus conocimientos en la formulación de planes de marketing digital.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'Aún no ha alcanzado el 70 % de respuestas correctas. Repase los contenidos del componente y realice nuevamente el cuestionario.',
     },
   }),
 }

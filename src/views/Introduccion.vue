@@ -2,19 +2,21 @@
 .curso-main-container.introduccion
   BannerInterno
   .container.tarjeta.tarjeta--blanca.p-4.p-md-5.mb-5
-    .titulo-principal.color-acento-contenido
+    
+    .titulo-principal.color-secundario
       .titulo-principal__numero
         span
           i.fas.fa-info
       h1 Introducción
-    
-    .row.justify-content-center.align-items-center           
-      .col-lg-12
-        figure
-          .video
-            iframe(width="560" height="315" src="https://www.youtube.com/embed/vdPrCjWJSHo?si=X4NxENRo3LLXAua_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. 
-
+      
+    p.mb-4 En el siguiente video se realiza la introducción al componente, y se hace referencia a algunos de los temas a tratar.  
+    .row
+      figure
+        .video
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/w8uKrnk6TC8?si=EgtVBqmBG3E4uVev" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
+        figcaption Video. Plan de marketing digital
+  
+  
 </template>
 
 <script>
@@ -23,14 +25,6 @@ export default {
   data: () => ({
     // variables de vue
   }),
-  mounted() {
-    this.$nextTick(() => {
-      this.$aosRefresh()
-    })
-  },
-  updated() {
-    this.$aosRefresh()
-  },
 }
 </script>
 
